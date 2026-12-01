@@ -1,0 +1,57 @@
+/* EMBER DRIFT — page chrome around the canvas. The game itself draws
+   everything (HUD included) on the canvas so screenshots show the full game. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #07030f;
+  color: #ffe9c4;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cabinet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 18px 12px;
+}
+
+.marquee {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.35em;
+  color: #ffb347;
+  text-shadow:
+    0 0 12px rgba(255, 140, 0, 0.85),
+    0 0 42px rgba(255, 90, 0, 0.45);
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 3px solid #ff7a1a;
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 3px #2a0a3d,
+    0 0 34px rgba(255, 122, 26, 0.45),
+    0 0 90px rgba(150, 40, 220, 0.25);
+  background: #0a0618;
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #b9a8d8;
+}
